@@ -1,0 +1,28 @@
+First connect your console cable and start minicom
+
+    Press the config button on the front of the switch and hold it while you unplug the power
+    Hold for about 15 seconds and look for the next screen
+    he system has been interrupted prior to initializing the
+    flash filesystem.  The following commands will initialize
+    the flash filesystem, and finish loading the operating
+        system software:
+        flash_init
+        load_helper
+        boot
+        switch:
+
+Load the flash
+
+    flash_init
+
+List the dir
+
+    dir flash:/
+
+del the configuration files and reboot
+
+    del flash:config.text
+    del flash:vlan.dat
+    boot
+
+
