@@ -1,0 +1,6 @@
+Configure interface ranges and access ports
+
+    Switch1(config-if-range)# interface range fastethernet 0/1-5  
+    Switch1(config-if-range)# switchport mode access
+    Switch1(config-if-range)# switchport access vlan 200
+    Switch1(config-if-range)# show vlan brief
