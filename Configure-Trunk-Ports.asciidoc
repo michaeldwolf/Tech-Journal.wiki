@@ -1,0 +1,6 @@
+Select the interface that you are using for the trunk
+
+    SW1(config)#interface GigabitEthernet0/2
+    SW1(config)#switchport mode trunk
+    SW1(config)#swithport trunk allowed vlan all
+    SW1(config)#show interfaces trunk
