@@ -38,4 +38,6 @@ Exit configuration mode.
 
 
 Setting the managment ip
+
+
      set interface sc0 172.16.84.17 255.255.255.0 172.16.84.255 
